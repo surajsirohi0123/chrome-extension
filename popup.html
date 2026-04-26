@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lumen Highlighter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">
+          <span class="logo-mark"></span>
+        </div>
+        <div class="brand-text">
+          <h1>Lumen</h1>
+          <p class="tag">your reading, remembered</p>
+        </div>
+      </div>
+      <div class="stats" id="stats">
+        <span class="stat-num" id="totalCount">0</span>
+        <span class="stat-label">highlights</span>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="search-wrap">
+        <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="search" placeholder="Search your highlights…" />
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-view="current">This page</button>
+        <button class="tab" data-view="all">All pages</button>
+      </div>
+    </div>
+
+    <main class="content" id="content">
+      <div class="empty" id="empty">
+        <div class="empty-illustration">
+          <div class="underline-mark"></div>
+          <div class="underline-mark short"></div>
+        </div>
+        <h2>No highlights yet</h2>
+        <p>Select any text on a page to begin highlighting. Your thoughts live here.</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="hint">
+        <kbd>⌘</kbd><kbd>⇧</kbd><kbd>H</kbd>
+        <span>to highlight selection</span>
+      </div>
+      <button class="export-btn" id="exportBtn" title="Export all highlights">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Export
+      </button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
